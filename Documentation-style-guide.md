@@ -4,7 +4,7 @@ The purpose of this document is to provide some basic guidelines to documentatio
 - **Keep it simple!** Choose the most straightforward way of saying things to keep your content accessible.
 - **Avoid overusing exclamation marks**. If what you’re saying is exciting, the reader should be able to pick up on that without you forcing the point.
 - **Remove** <strike>any</strike> **unnecessary** <strike>or unneeded</strike> **words** to tighten up <strike>the flow of</strike> your writing.
-- Write in an active rather than passive voice. So for step one of your tutorial, you might write:
+- **Write in an active voice** rather than a passive one. So for step one of your tutorial, you might write:
   - *Download the latest version of Symphony*, not:
   - *The latest version of Symphony is installed*
 - **Limited use of contractions is okay** because it makes your writing sound natural, and can add nuance to your writing (don’t typically sounds softer than do not). Colloquial terms aren’t okay because they make you harder to understand.
