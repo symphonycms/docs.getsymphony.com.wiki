@@ -1,6 +1,6 @@
 The [Symphony Documentation](http://docs.getsymphony.com) site is written in Markdown, hosted on GitHub pages and transformed into HTML by Jekyll:
 
-- Markdown transforms plain text into HTML. It makes \*\*this\*\* become `<strong>this</strong>`. The specific type of Markdown used is [Kramdown](http://kramdown.gettalong.org/quickref.html).
+- Markdown transforms plain text into HTML. It makes \*\*this\*\* become `<strong>this</strong>`.
 - [Jekyll](http://jekyllrb.com) is a simple but powerful tool – it turns simple Markdown files into fully-fledged static websites based on templates.
 - GitHub Pages makes it easy for webpages stored on GitHub to be served as websites. GitHub Pages supports Jekyll, so whenever a Markdown file is updated in the repository, the change is reflected on the documentation site immediately.
 
