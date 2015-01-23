@@ -11,7 +11,8 @@
 - Write drunk, edit sober. Alcohol and XSLT probably don’t mix, but there is some useful advice here: when writing, begin by getting your ideas down roughly at first, then focus on perfecting them later. Setting the bar too high for your first draft offers a quick route to writer’s block.
 
 ### Being clear
-> “The Internet is a jungle and web users are information foragers within it. “
+> "The Internet is a jungle and web users are information foragers within it."
+
 Usability guru Jakob Nielsen championed this comparison based on his finding that the majority of Internet users scan websites in their quest to find useful information as quickly as possible. 
 According to Nielsen, the success of online writing depends on three things: conciseness, scan-ability and objectivity.
 
