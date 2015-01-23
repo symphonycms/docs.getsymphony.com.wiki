@@ -1,5 +1,3 @@
-## How the Symphony Documentation site works
-
 The [Symphony Documentation](http://docs.getsymphony.com) site is written in Markdown, hosted on GitHub pages and transformed into HTML by Jekyll:
 
 - Markdown transforms plain text into HTML. It makes \*\*this\*\* become `<strong>this</strong>`. The specific type of Markdown used is [Kramdown](http://kramdown.gettalong.org/quickref.html).
