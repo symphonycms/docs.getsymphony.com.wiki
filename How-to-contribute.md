@@ -4,7 +4,7 @@ The [Symphony Documentation](http://docs.getsymphony.com) site is written in Mar
 - [Jekyll](http://jekyllrb.com) is a simple but powerful tool – it turns simple Markdown files into fully-fledged static websites based on templates.
 - GitHub Pages makes it easy for webpages stored on GitHub to be served as websites. GitHub Pages supports Jekyll, so whenever a Markdown file is updated in the repository, the change is reflected on the documentation site immediately.
 
-## Creating or editing a page
+## Creating or editing pages
 *Very basic git/GitHub experience is assumed.*
 - Begin by forking the repository.
 - If the page already exists, locate the file, then edit it. If you're adding a new page, create it in the relevant folder of the repository (beneath /docs/), being sure to use the extension `.md`. Filenames should contain hyphens not underscores and be similar to your page headline without being excessively long.
