@@ -2,7 +2,7 @@ The purpose of this document is to provide some basic guidelines to documentatio
 
 ### Some basic tips
 - **Keep it simple!** Choose the most straightforward way of saying things to keep your content accessible.
-- Avoid overusing exclamation marks. If what you’re saying is exciting, the reader should be able to pick up on that without you forcing the point.
+- **Avoid overusing exclamation marks**. If what you’re saying is exciting, the reader should be able to pick up on that without you forcing the point.
 - **Remove** <strike>any</strike> **unnecessary** <strike>or unneeded</strike> **words** to tighten up <strike>the flow of</strike> your writing.
 - Write in an active rather than passive voice. So for step one of your tutorial, you might write:
   - *Download the latest version of Symphony*, not:
