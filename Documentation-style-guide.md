@@ -7,7 +7,7 @@ The purpose of this document is to provide some basic guidelines to documentatio
 - **Write in an active voice** rather than a passive one. So for step one of your tutorial, you might write:
   - *Download the latest version of Symphony*, not:
   - *The latest version of Symphony is installed*
-- **Limited use of contractions is okay** because it makes your writing sound natural, and can add nuance to your writing (don’t typically sounds softer than do not). Colloquial terms aren’t okay because they make you harder to understand.
+- **Limited use of contractions – can't, won't, don't – is okay** because it makes your writing sound natural, and can add nuance to your writing (don’t typically sounds softer than do not). Colloquial terms aren’t okay because they make you harder to understand.
 - **Write drunk, edit sober**. Alcohol and XSLT probably don’t mix, but there is some useful advice here: when writing, begin by getting your ideas down roughly at first, then focus on perfecting them later. Setting the bar too high for your first draft offers a quick route to writer’s block.
 
 ### Being clear
