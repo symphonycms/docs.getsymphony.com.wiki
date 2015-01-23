@@ -17,12 +17,12 @@ layout: docs
 ---
 </pre>
 - If you're adding a new page, or edit the id of an existing page, you'll need to update the site navigation accordingly. The site navigation file is located at `_data/nav_docs.yml`, and looks like this:
-<code>
+<pre>
 \- id: parent-page
-  title: Parent Page
-  items:
-  \- id: child-page
-    title: Child Page
-</code>
+&nbsp;&nbsp;title: Parent Page
+&nbsp;&nbsp;items:
+&nbsp;&nbsp;\- id: child-page
+&nbsp;&nbsp;&nbsp;&nbsp;title: Child Page
+</pre>
 Note that child pages are indented below their parent.
 - When you've finished creating/updating your page. Submit a pull request so that your submission can be reviewed and merged.
